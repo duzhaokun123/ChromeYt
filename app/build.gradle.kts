@@ -78,7 +78,7 @@ android {
 
 dependencies {
   compileOnly("de.robv.android.xposed:api:82")
-  implementation("org.luckypray:dexkit:2.3.0")
+  implementation("org.luckypray:dexkit:2.3.1")
   implementation("androidx.annotation:annotation:1.11.0")
   implementation("com.github.iamironz:unsafe:0.0.6")
   implementation("org.lsposed.hiddenapibypass:hiddenapibypass:6.2")
@@ -86,8 +86,8 @@ dependencies {
   implementation("androidx.room3:room3-runtime:3.0.3")
   ksp("androidx.room3:room3-compiler:3.0.3")
   implementation("androidx.core:core-ktx:1.19.1")
-  implementation("io.ktor:ktor-client-core:3.6.1")
-  implementation("io.ktor:ktor-client-android:3.6.1")
+  implementation("io.ktor:ktor-client-core:3.6.2")
+  implementation("io.ktor:ktor-client-android:3.6.2")
   implementation("androidx.browser:browser:1.10.0")
   implementation("com.hrakaroo:glob:0.9.0")
 
